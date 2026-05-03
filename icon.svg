@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="100" fill="#0f1e2e"/>
+  <rect width="512" height="512" rx="100" fill="url(#bg)"/>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#162840"/>
+      <stop offset="100%" stop-color="#0f1e2e"/>
+    </linearGradient>
+    <linearGradient id="cross" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a6fc4"/>
+      <stop offset="100%" stop-color="#17c3ce"/>
+    </linearGradient>
+  </defs>
+  <!-- Cross symbol -->
+  <rect x="220" y="130" width="72" height="252" rx="20" fill="url(#cross)"/>
+  <rect x="130" y="220" width="252" height="72" rx="20" fill="url(#cross)"/>
+  <!-- Glow -->
+  <circle cx="256" cy="256" r="140" fill="none" stroke="#17c3ce" stroke-width="4" opacity="0.2"/>
+</svg>

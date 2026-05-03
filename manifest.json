@@ -1,0 +1,19 @@
+{
+  "name": "CliniqPro — Clinical Management",
+  "short_name": "CliniqPro",
+  "description": "Admin-only clinical patient management system",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f1e2e",
+  "theme_color": "#0f1e2e",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["medical", "health", "productivity"]
+}
